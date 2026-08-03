@@ -1,0 +1,161 @@
+.comp-subscribe {
+    color: $white;
+    padding: 50px 0;
+
+    &__row {
+        padding-bottom: 25px;
+    }
+
+    h2 {
+        padding: 0;
+        text-transform: uppercase;
+    }
+
+    &__formCon {
+        padding: 25px 0 35px;   
+    }
+
+    &__form-item {
+        padding: 0 0 20px; 
+        width: 100%;
+
+        input,
+        select {
+            width: 100%;
+            border: 1px solid $white;
+            background: none;
+            height: 45px;
+            padding: 5px 15px;
+            color: $white;
+            font-family: $Acumin;
+            font-weight: 600;
+        }        
+
+        select {
+            -webkit-appearance:none; 
+            -moz-appearance:none;  
+            -ms-appearance:none; 
+            appearance:none; 
+            text-transform: uppercase;
+
+            &:focus {
+                outline: none;
+            }
+
+            option {
+                color: $default;
+                text-transform: initial;
+            }
+        }
+
+        ::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+            color: $white;
+            opacity: 1; /* Firefox */
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+          }
+          
+          :-ms-input-placeholder { /* Internet Explorer 10-11 */
+            color: $white;
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+          }
+          
+          ::-ms-input-placeholder { /* Microsoft Edge */
+            color: $white;
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+          }
+    }
+
+    &__select {
+        position: relative;
+
+        &:after {
+            font-family: $FontAwesomeFont;
+            content: "\f107";
+            font-size: 2.5rem;            
+            line-height: 0;
+            position: absolute;
+            z-index: 1;
+            right: 35px;
+            top: 50%;            
+            height: 0;
+            width: 0;
+            pointer-events: none;
+            
+        }
+    }
+
+}
+
+@media (min-width: $breakpoint-min-768) {
+    .comp-subscribe {
+
+        &__row {
+            padding-bottom: 30px;
+        }
+
+        &__formCon {
+            display: flex;
+            flex-grow: 1;
+            align-items: center;     
+            padding: 25px 0 60px;   
+        }
+
+        &__form-item {
+            padding: 0 10px; 
+            width: 40%;
+
+            &:first-child {
+                width: 60%;
+                padding-left: 0;
+            }
+
+            &:last-child {
+                padding-right: 0;
+            }
+        }
+    }
+}
+
+@media (min-width: $breakpoint-min-992) {
+    .comp-subscribe {
+
+        &__row {
+            display: flex;
+            align-items: center;
+            padding-bottom: 0;
+        }
+
+        &__formCon {   
+            padding: 0 30px;
+        }
+
+        &__form-item {
+
+            ::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+                font-size: 1.35rem;
+            }
+            
+            :-ms-input-placeholder { /* Internet Explorer 10-11 */
+                font-size: 1.35rem;
+            }
+            
+            ::-ms-input-placeholder { /* Microsoft Edge */
+                font-size: 1.35rem;
+            }
+
+            select {
+                font-size: 1.35rem;
+                letter-spacing: 0.1rem;
+
+                option {
+                    font-size: initial;
+                }
+            }
+
+        }
+
+    }
+}

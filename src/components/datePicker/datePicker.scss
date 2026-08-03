@@ -1,0 +1,14 @@
+.far,
+.fas {
+    font-family: $FontAwesomeFont;
+    font-style: normal;
+    font-size: 2rem;
+}
+.fa-calendar-alt:before {
+    content: "\f073";
+}
+.datepicker-month:after {
+    font-family: $FontAwesomeFont!important;
+    content: "\f078"!important;
+    display: none!important;
+}

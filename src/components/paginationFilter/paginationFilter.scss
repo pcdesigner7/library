@@ -1,0 +1,148 @@
+
+
+.asta-pagination {
+
+    ul {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        li {
+            margin: 0 4px;      
+            border: 1.5px solid $default;
+            border-radius: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;    
+            overflow: hidden; 
+
+            &:first-child{
+                &.active {
+                    background: none;
+
+                    span.current.prev {
+                        color: $default;
+                        opacity: 0.25;
+                        font-weight: 700;
+                    }
+                }
+
+                span {
+                    span {
+                        max-width: 20px;
+                        overflow: hidden;
+                        margin-left: 20px;
+                    }
+                }
+            }
+
+            &:last-child{
+                &.active {
+                    background: none;
+
+                    span.current.next {
+                        color: $default;
+                        opacity: 0.25;
+                        font-weight: 700;
+                    }
+                }
+
+                span {
+                    span {
+                        max-width: 20px;
+                        overflow: hidden;
+                    }
+                }
+            }
+
+            &:first-child,
+            &:last-child {
+                border: none;   
+
+                a {                               
+                    display: block;
+
+                    span {
+                        max-width: 20px;
+                        overflow: hidden;
+                        margin-left: 10px;
+                    }
+                }                
+            }
+
+            &:last-child {
+                a {
+                    span {
+                        margin-left: 0;
+                    }
+                }
+                
+            }
+
+            &.active {
+                background-color: $default;
+
+                > span {
+                    color: $white;
+                    font-family: $Gotham;
+                    font-size: 1.6rem;
+                }                
+
+                a {                    
+                    color: $white;
+                }
+            }
+
+            &.disabled {
+                cursor: none;
+                pointer-events: none;
+                
+                a {
+                    opacity: 0.25;
+                    cursor: default;
+                }
+
+                span {
+                    color: $default;
+                    font-size: 2rem;
+                    font-family: $Gotham;
+                    font-weight: 700;
+                }
+            }
+
+            a {            
+                font-weight: 700;
+                display: flex;                
+                width: 38px;
+                align-items: center;
+                justify-content: center;
+                height: 38px;
+                line-height: 1;
+                color: $default;
+                margin-left: 0;
+                border: none;
+                padding: 0;
+
+                &:hover {
+                    background: $white;
+                }
+            }
+
+            span {
+                font-family: $FontAwesomeFont;
+                font-size: 4rem;                
+                -webkit-text-stroke: 1px $white;                
+            }      
+            
+            &.next {
+                cursor: pointer;
+            }
+        }
+    }
+
+    &__count {
+        padding-top: 20px;
+    }
+}

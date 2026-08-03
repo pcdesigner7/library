@@ -1,0 +1,27 @@
+.comp-breadcrumb{
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    list-style: none;
+
+    &__item {
+        + .comp-breadcrumb__item {
+            padding-left: 0.5rem;
+
+            &:before {
+                content: "/";
+                padding-right: 0.5rem;
+            }
+        }
+
+        a {
+            color: $blue;
+        }
+    }
+
+    &--withbg {
+        background: rgba($gray, 0.35);
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+    }
+}

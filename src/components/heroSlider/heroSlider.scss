@@ -1,0 +1,142 @@
+
+.slick-dots {
+    li {
+      width: 10px;
+      height: 10px;
+      margin: 3px;
+  
+        button{
+          &:before {
+            width: 10px;
+            height: 10px;
+            content: "";
+            background: none;
+            border: 1px solid $default;
+            border-radius: 100%;
+            opacity: 1;
+          }
+        }
+      &:only-child {
+        display: none;
+      }
+    }
+  
+    li.slick-active {
+      button{
+        &:before {
+          background: $default;
+          opacity: 1;
+        }
+      }
+    }
+}
+
+
+.slick-prev,
+.slick-next {
+  width: auto;
+  height: auto;
+  left: 0;
+  z-index: 1;
+
+    &:before {
+    //   content: "";
+      position: absolute;   
+      opacity: 1;
+      left: 15px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+}
+
+.slick-next {
+  right: 15px;
+  left: inherit;
+      
+  &:before {      
+      left: inherit;
+      right: 0px;
+  }
+
+}
+
+.comp-hero {
+    position: relative;   
+  
+    &__slider {
+        position: relative;
+
+        .slick-dots {
+            bottom: 40px;
+            li {
+                button:before {
+                    background: none;
+                    border-color: white;
+                }
+            }
+            li.slick-active {
+                button:before {
+                    background: $white;
+                    opacity: 1;
+                }
+            }            
+        }
+    }
+
+    &__item {
+        position: relative;
+        padding-bottom: 240px;
+        background: $black;        
+
+        figure {
+            position: relative;
+        }
+        
+        img {
+            width: 100%;
+        }
+    }    
+  
+   
+}
+
+@media (min-width: $breakpoint-min-768) {
+
+    .comp-hero {
+
+        &__item {
+            padding-bottom: 0;
+            background: none;
+
+            figure {
+                &:after {
+                    display: none;
+                }
+            }
+        }    
+    }
+
+}
+
+
+@media (min-width: $breakpoint-min-1200) {
+
+    .slick-dots {
+
+        li {
+          width: 15px;
+          height: 15px;
+          margin: 0 7px;
+    
+          button {
+            &:before {
+    
+              width: 15px;
+              height: 15px;
+            }
+          }
+        }
+        
+    }   
+
+}

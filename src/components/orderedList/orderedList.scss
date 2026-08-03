@@ -1,0 +1,19 @@
+.comp-ol-list {
+    list-style: none;
+    counter-reset: item;
+
+    li {
+        position: relative;
+        padding: 0 0px 12px 30px;
+        counter-increment: item;
+        list-style: none;
+
+        &:before {
+            content: counter(item)'.';
+            position: absolute;
+            left: 0px;
+            top: 0px;
+        }
+
+    }
+}

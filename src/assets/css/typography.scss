@@ -1,0 +1,48 @@
+html {
+    font-size: 10px;
+} 
+
+body  {
+    font: 400 1.6rem/1.6 $Gotham, serif;     
+    color: $default; 
+}
+
+h1, .h1, 
+h2, .h2,
+h3, .h3,
+h4, .h4,
+h5, .h5 {    
+    font-family: $styleScript;
+    font-weight: 400; 
+    line-height: 1.1;
+    padding-bottom: 20px;
+    letter-spacing: 0.05rem;
+}
+
+h1, .h1 {
+    font-size: $h1-size;    
+}
+
+h2, .h2 {
+    font-size: $h2-size;    
+}
+
+h3, .h3 {
+    font-size: $h3-size;    
+}
+
+h4, .h4 {
+    font-size: $h4-size;    
+}
+
+h5, .h5 {
+    font-size: $h5-size;    
+}
+
+@media (min-width: $breakpoint-min-1200) {
+     
+    h1, .h1 {
+        font-size: 6.5rem;    
+    }
+   
+}

@@ -1,0 +1,54 @@
+/* Accordion */
+.comp-accordion {
+    padding: 15px 0;
+  
+    &__card {    
+      padding: 45px 25px 30px;
+  
+      &:nth-child(odd) {
+        background: rgba($gray, 0.12);
+  
+        
+      }
+    }
+  
+    &__card-header {
+      h4 {
+        font-family: $Gotham;
+  
+        a {
+          position: relative;
+          display: block;
+          padding-right: 40px;
+  
+          &:after {
+            content: "\f106";
+            position: absolute;
+            top: 50%;
+            right: 0;
+            font-size: 4rem;
+            line-height: 1;
+            transition: $transition-ease;
+            transform: translateY(-50%);
+            font-weight: 400;
+            font-family: $FontAwesomeFont;
+            color: $default;
+          }
+  
+          &.active {
+            &:after {
+              content: "\f107";
+            }
+          }
+          
+        }
+      }
+    }
+  
+    &__card-body {
+      padding-right: 50px;
+      display: none;
+    }
+  
+  }
+  

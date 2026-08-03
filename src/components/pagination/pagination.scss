@@ -1,0 +1,55 @@
+
+.comp-pagination{
+    padding: 15px 0 40px;
+
+    &__wrapper {
+        display: flex;
+    }
+
+    .page-item {
+        font-size: 20px;
+        padding: 0 4px;
+
+        .page-link {
+            border-radius: 0px;
+            border: none;
+            color: $default;
+
+            &:hover, &:focus {
+                background: none;
+                outline: none;
+                box-shadow: none;
+            }
+        }
+
+        .fa {
+            font-size: 30px;
+            color: $default;
+        }
+
+        input[type="text"] {
+            max-width: 50px;
+            text-align: center;
+            border-radius:0px;
+
+            &:hover, &:focus {
+                background: none;
+                outline: none;
+                box-shadow: none;
+            }
+
+        }
+
+        &.active {
+            a {
+                background-color: $cyan;
+                color: $white;
+
+                &:hover {
+                    background-color: $cyan;
+                }
+            }
+            
+        }
+    }
+}

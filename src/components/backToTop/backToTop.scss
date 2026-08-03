@@ -1,0 +1,23 @@
+.back-to-top {
+    display: none;
+
+    a {
+        position: fixed;
+        bottom: 0px;
+        right: 0;
+        width: 50px;
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: $black;
+        color: $white;
+    
+        i {
+            font-size: 3.5rem;
+            color: $white;
+            line-height: 0;
+        }
+    }
+    
+}

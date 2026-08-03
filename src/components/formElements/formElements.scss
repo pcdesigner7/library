@@ -1,0 +1,26 @@
+/* Checkbox styles */
+.customCheckbox[type="checkbox"]:checked + label::after, .custom-select-v3::before {display: inline-block; font: normal normal normal 14px/1 $FontAwesomeFont; font-size: inherit; text-rendering: auto; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;}
+.customCheckbox[type="checkbox"]:checked + label::after{ content:"\f00c"; }
+.custom-select-v3::before{ content:"\f078";}
+.customCheckbox[type="checkbox"]:not(:checked), .customCheckbox[type="checkbox"]:checked { left: -9999px; position: absolute;}
+.customCheckbox[type="checkbox"]:not(:checked) + label, .customCheckbox[type="checkbox"]:checked + label { cursor: pointer; font-size: 17px;  font-weight: normal; line-height: 24px; padding: 0 15px 0 32px; position: relative;}
+.customCheckbox[type="checkbox"]:not(:checked) + label::before, .customCheckbox[type="checkbox"]:checked + label::before {background:$white; border: 1px solid $default; content: ""; height: 21px; left: 0;  position: absolute; top: 0; width: 21px;}
+.customCheckbox[type="checkbox"]:not(:checked) + label::after, .customCheckbox[type="checkbox"]:checked + label::after { color: $white; font-size: 15px; height: 20px; left: 1px; line-height: 20px; position: absolute;  text-align: center; top: 1px;  transition: all 0.1s ease 0.1s; width: 20px; background: $default;}
+.customCheckbox[type="checkbox"]:not(:checked) + label::after {  opacity: 0;  transform: scale(0);}
+.customCheckbox[type="checkbox"]:checked + label::after {  opacity: 1;  transform: scale(1);}
+.customCheckbox[type="checkbox"]:disabled:not(:checked) + label::before, .customCheckbox[type="checkbox"]:disabled:checked + label::before { background-color: #ddd; border-color: #bbb;  box-shadow: none;}
+.customCheckbox[type="checkbox"]:disabled:checked + label::after { color: #999;}
+.customCheckbox[type="checkbox"]:disabled + label { color: #aaa;}
+
+
+/* Radio */
+.customRadio[type="radio"]:not(:checked), .customRadio[type="radio"]:checked {  left: -9999px; position: absolute;}
+.customRadio[type="radio"]:not(:checked) + label, .customRadio[type="radio"]:checked + label { cursor: pointer; font-weight: normal;line-height: 21px; margin-bottom: 10px; margin-right: 16px; padding-left: 30px; position: relative;}
+.customRadio[type="radio"]:not(:checked) + label::before, .customRadio[type="radio"]:checked + label::before { border: 1px solid $default; border-radius: 50%;
+    content: ""; height: 20px; left: 0; position: absolute; top: 0;  width: 20px;}
+.customRadio[type="radio"]:checked + label::before { opacity: 1; border-radius: 50%; content: ""; height: 20px; left: 0px; position: absolute;  text-align: center; top: 0px;  width: 20px; border: 6px solid $default;}
+.customRadio[type="radio"]:disabled:not(:checked) + label::before, .customRadio[type="radio"]:disabled:checked + label::before { background-color: #ddd; border-color: #bbb;  box-shadow: none;}
+
+/* Input */
+.form-control { min-height: 45px; padding: 0.75rem; border-radius: 0px; border-color: $default; font-size: 1.6rem;}
+.form-control:focus {box-shadow: none; border-color: $default;}

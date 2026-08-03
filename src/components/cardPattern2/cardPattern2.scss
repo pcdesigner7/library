@@ -1,0 +1,51 @@
+.card-pattern2 {
+
+    &__imageCon {
+        position: relative;
+        margin-bottom: 25px;
+
+        img {
+            width: 100%;
+            display: block;
+        }
+    }
+
+    &__desc {
+
+        h3 {
+            text-transform: uppercase;
+            padding-bottom: 10px;
+        }
+
+        p {
+            strong {
+                font-weight: 700;
+            }
+        }
+
+    }
+
+    &__sub {
+        font-family: $Acumin;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 0.25rem;
+        padding-bottom: 5px;
+    }
+}
+
+@media (min-width: $breakpoint-min-1200) {
+    .card-pattern2 {
+
+        &__desc {
+            p {
+                strong {
+                    span {
+                        display: inline-block;
+                    }
+                }
+            }
+        }
+    }
+
+}

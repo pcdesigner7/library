@@ -1,0 +1,40 @@
+
+/* Card - Pattern 1 */
+.card-pattern1 {
+    position: relative;
+    height: calc(100% - 30px);
+    margin-bottom: 20px;
+
+    &:after {
+        content: "";
+        clear: both;
+        display: block;
+    }
+
+    img {
+        width: 100%;
+        display: block;
+    }
+
+    &__desc {
+        color: $white;
+        padding: 35px 35px 90px;
+    }
+
+    &__title {
+        padding-bottom: 15px;
+        text-transform: uppercase;
+
+        a {
+            color: $white;
+        }
+    }
+
+    .btn {
+        position: absolute;
+        bottom: 30px;
+        left: 35px;
+    }
+
+}
+

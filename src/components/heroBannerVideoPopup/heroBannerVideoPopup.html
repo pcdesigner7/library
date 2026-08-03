@@ -1,0 +1,43 @@
+
+<div class="py-5">
+  <div class="container">
+    <h2>Hero - Video Popup</h2>
+  </div>
+  <section class="comp-hero">
+    <figure>
+      <picture>
+        <source media="(max-width:767px)" srcset="../../assets/images/Hero-mobile.jpg">
+        <img src="../../assets/images/Hero.jpg" alt="" class="lazyload"/>
+      </picture>
+    </figure>
+    <div class="comp-hero__content">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6">
+            <a href="javascript:void(0)" class="play-video" data-src="https://www.youtube.com/embed/8aHUlxftbF8">
+              <img src="@/assets/images/video-play-icon.png" alt="" />
+            </a>  
+            <div class="comp-hero__subTitle">CONSECTER ELITSED</div>
+            <h1 class="comp-hero__title">Your Ticket To Success</h1>
+            <div class="comp-hero__desc">
+              <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div> 
+  </section>
+   <!-- video modal -->
+   <div class="video-modal">
+    <button type="button" class="close-video-modal">
+      <span>&times;</span>
+    </button> 
+    <div id="video-modal-content" class="video-modal-content">      
+      <!-- iframe -->
+      <iframe class="embed-responsive-item" src="" id="video" width="100%" height="100%" allowscriptaccess="always" allowfullscreen allow="autoplay"></iframe>
+    </div>
+    <div class="overlay"></div>
+  </div>
+</div>
+
+
